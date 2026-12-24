@@ -84,16 +84,7 @@
       border-color: #22c55e !important;
     }
 
-    /* 4. Portada (Hero) */
-    #hero h2 {
-      color: #ffffff !important; 
-    }
-    #hero p span {
-      color: #22c55e !important; 
-    }
-    .typed-cursor {
-      color: #22c55e !important;
-    }
+    /* 4. Portada (Hero): estilos en assets/css/main.css */
 
     /* 5. Estructura visual de Tarjetas 3D MATE (Cards) */
     .about .content, 
@@ -268,10 +259,42 @@
 
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
-      <img src="assets/img/fondo.jpg" alt="" data-aos="fade-in" class="">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h2>Gonzalo Bretón García</h2>
-        <p>Soy <span class="typed" data-typed-items="Programador web, Programador móvil, Administrador de sistemas, Programador de software">Programador web</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+      <div class="hero-text">
+        <h2>Soy Gonzalo Bretón, desarrollador de aplicaciones y administrador de sistemas</h2>
+        <p>Me he formado en las dos partes: programo aplicaciones web y móviles, y configuro las redes y los equipos en los que funcionan.</p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="hero-btn hero-btn-main">Ver mi trabajo</a>
+          <a href="#contact" class="hero-btn">Contactar</a>
+        </div>
+      </div>
+
+      <div class="hero-stack">
+        <div class="hero-window">
+          <div class="hero-label">
+            <strong>Desarrollo</strong>
+            <span>DAM, 2023 - 2025</span>
+          </div>
+          <pre aria-hidden="true"><b>@GetMapping</b>(<i>"/gonzalo"</i>)
+<b>public</b> Perfil inicio() {
+  <b>return new</b> Perfil(
+    <i>"Java"</i>, <i>"Spring Boot"</i>,
+    <i>"JavaScript"</i>, <i>"SQL"</i>);
+}</pre>
+        </div>
+
+        <div class="hero-cables" aria-hidden="true"></div>
+
+        <div class="hero-rack">
+          <div class="hero-label">
+            <strong>Sistemas</strong>
+            <span>ASIR, 2025 - 2027</span>
+          </div>
+          <ul>
+            <li>Redes Cisco</li>
+            <li>Subnetting IPv4 / IPv6</li>
+            <li>Windows y Ubuntu</li>
+          </ul>
+        </div>
       </div>
     </section><!-- /Hero Section -->
 
