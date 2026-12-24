@@ -615,6 +615,7 @@ section,
 
   .hero p {
     font-size: 20px;
+    min-height: 3em; /* Dos líneas: evita que el bloque salte al rotar los textos */
   }
 }
 
